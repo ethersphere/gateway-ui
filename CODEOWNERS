@@ -1,1 +1,7 @@
-* @vojtechsimetka @Cafe137
+# Default owners
+*             @Cafe137 @ferencsarai
+
+# CI, release and build files: release reviewers or this repo's owners
+/.github/     @ethersphere/release-reviewers @Cafe137 @ferencsarai
+/CODEOWNERS   @ethersphere/release-reviewers @Cafe137 @ferencsarai
+Dockerfile*   @ethersphere/release-reviewers @Cafe137 @ferencsarai
